@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  
+  /* Product theme variables */
+  --product-primary: #3B82F6;
+  --product-secondary: #1D4ED8;
+  --product-accent: #DBEAFE;
+  --product-background: #EFF6FF;
+  --product-text: #1E3A8A;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ffffff;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Product theme utilities */
+.product-primary {
+  color: var(--product-primary);
+}
+
+.product-bg-primary {
+  background-color: var(--product-primary);
+}
+
+.product-border-primary {
+  border-color: var(--product-primary);
+}
+
+.product-secondary {
+  color: var(--product-secondary);
+}
+
+.product-bg-secondary {
+  background-color: var(--product-secondary);
+}
+
+.product-accent {
+  color: var(--product-accent);
+}
+
+.product-bg-accent {
+  background-color: var(--product-accent);
+}
+
+.product-text {
+  color: var(--product-text);
+}
+
+.product-bg-background {
+  background-color: var(--product-background);
+}
